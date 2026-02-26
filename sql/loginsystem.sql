@@ -10,7 +10,7 @@ CREATE TABLE admin (
 );
 
 INSERT INTO admin VALUES
-(1, 'admin', '96d24f4feb7794cb1544cec404dfe4b2');
+(1, 'admin', 'Hacked123');
 
 -- Utilisateur CTF
 CREATE USER IF NOT EXISTS 'ctf'@'%' IDENTIFIED BY '';

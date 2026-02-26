@@ -18,7 +18,7 @@ if (isset($_POST['login'])) {
         $user = mysqli_fetch_assoc($ret);
     }
 
-    if ($user && md5($password) === $user['password']) {
+    if ($user && $password === $user['password']) {
         $_SESSION['login'] = $user['username'];
         $_SESSION['id'] = $user['id'];
         header("Location: admin/manage");
